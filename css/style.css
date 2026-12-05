@@ -1843,3 +1843,7 @@ li {
 .story-lightbox-next {
   right: 1.25rem;
 }
+
+footer, .site-footer {
+   border-top: 3px solid #f5f2eb;
+}
